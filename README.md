@@ -108,4 +108,3 @@ Per scenario and per check: `results/raw/final/REPORT.md`, `results/raw/frontier
 - micro1 PersonalAgentBench: https://www.micro1.ai/personal-agent-bench
 - τ-bench (customer-service agent benchmark). This differs by having many clients at once, a moving clock, and checking the report against state.
 - No code or data reused from other benchmarks. Dependencies: `openai` (Apache-2.0), `pytest` (MIT). This repo: MIT.
-- Claude Code drafted most of the code, scenarios and this README. I wrote the per-message retry check and its test, reviewed the scenarios and checks, and decided the judgment calls in the audit.
